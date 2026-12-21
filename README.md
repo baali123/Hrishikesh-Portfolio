@@ -1,36 +1,30 @@
-# Hrishikesh More | Software Engineer
-A responsive, original personal portfolio showcasing selected professional experience, education, technical skills, and three featured projects in this order:
+# Hrishikesh More — Portfolio
 
-1. AI-Powered Finance App
-2. Meet Platform
-3. Valorant Stats
+This is my personal portfolio website showcasing my work as a
+Software Engineer with a strong focus on:
 
-## Stack
-HTML, CSS, vanilla JavaScript, Vite. No database or server-side API is needed.
+- Full-stack software development
+- REST APIs and enterprise applications
+- AI and LLM evaluation
+- Mobile application development
+- Data analytics
 
-## Run locally
-Use Node.js 22.12+ (Node.js 24 LTS recommended) and npm.
+The website highlights my:
 
-```sh
-npm ci
-npm run dev
-```
+- Featured projects
+- Professional experience
+- Educational background
+- Technical skills
+- Professional achievements
 
-Open the localhost URL shown by Vite (typically http://localhost:5173).
+Built with a clean, modern, and responsive design that
+emphasizes technical expertise and professional impact.
 
-## Production build
-```sh
-npm run build
-npm run preview
-```
+### Tech Stack
 
-## Edit the portfolio
-- `index.html`: content, sections, navigation, contact links.
-- `src/app.js`: featured project data, filters, search, theme, project dialogs and contact email draft.
-- `src/styles.css`: layout, colors, responsive styles and themes.
-- `public/assets/`: photo and downloadable résumé.
+- HTML5
+- CSS3
+- JavaScript
+- Vite
 
-The project thumbnails are illustrative previews, not actual screenshots. The contact form opens a prefilled email draft; it does not transmit messages itself. Review personal contact information in the résumé before publishing.
-
-## Deploy on Vercel
-Create an empty repository named `hrishikesh-portfolio` under your GitHub account, push this folder, and import the GitHub repository at https://vercel.com/new. Use Vite as the framework preset, the root directory as `./`, and `npm run build` as the build command with `dist` as the output directory. These settings are also included in `vercel.json`. No environment variables are required.
+© 2026 Hrishikesh More
