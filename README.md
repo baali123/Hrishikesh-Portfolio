@@ -1,7 +1,8 @@
 # Hrishikesh More — Portfolio
 
-This is my personal portfolio website showcasing my work as a
-Software Engineer with a strong focus on:
+🌐 **Live Portfolio:** [Visit my portfolio](https://hrishikesh-portfolio-ebon.vercel.app/)
+
+My personal portfolio website showcasing my experience as a Software Engineer with a strong focus on:
 
 - Full-stack software development
 - REST APIs and enterprise applications
@@ -9,16 +10,14 @@ Software Engineer with a strong focus on:
 - Mobile application development
 - Data analytics
 
-The website highlights my:
+### Highlights
 
-- Featured projects
-- Professional experience
+- Featured projects and technical implementations
+- Professional experience and achievements
 - Educational background
-- Technical skills
-- Professional achievements
+- Technical skills and expertise
 
-Built with a clean, modern, and responsive design that
-emphasizes technical expertise and professional impact.
+Designed with a clean, modern, and responsive interface to highlight my technical expertise and professional impact.
 
 ### Tech Stack
 
@@ -26,7 +25,8 @@ emphasizes technical expertise and professional impact.
 - CSS3
 - JavaScript
 - Vite
+- Vercel (Hosting & Deployment)
 
-🌐 **Live Portfolio:** [Visit my portfolio](https://hrishikesh-portfolio-ebon.vercel.app/)
+---
 
 © 2026 Hrishikesh More
