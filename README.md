@@ -27,4 +27,6 @@ emphasizes technical expertise and professional impact.
 - JavaScript
 - Vite
 
+🌐 **Live Portfolio:** [Visit my portfolio](https://hrishikesh-portfolio-ebon.vercel.app/)
+
 © 2026 Hrishikesh More
